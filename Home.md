@@ -2,7 +2,7 @@
 
 ### Coordinates transfer
 
-Let's consider the canonical celestial orthonormal basis:
+Let's consider the Celestial Equatorial Frame:
 
 $$
 R_0 = (\vec{\gamma},\vec{y_0},\vec{N})
@@ -40,9 +40,9 @@ $$
 \end{matrix}
 $$
 
-Now the good point is that these equations of transfer from $R_0$ to $R_2$ can either apply from the canonical celestial frame to the star direction (aka the star RA-DEC coordinates), from the telescope frame to the star direction (aka the star position in the telescope frame), and from the canonical celestial frame to the telescope frame (aka error term). Let's define the index $T$ for the star coordinates in the telescope frame, and the index $E$ for the telescope coordinates in the canonical frame. No index represent the true RA-DEC coordinates of the star.
+Now the good point is that these equations of transfer from $R_0$ to $R_2$ can either apply from the Celestial Equatorial Frame to the star direction (aka the star RA-DEC coordinates), from the telescope frame to the star direction (aka the star position in the telescope frame), and from the Celestial Equatorial Frame to the telescope frame (aka the telescope position error). Let's define the index $T$ for the star coordinates in the telescope frame, and the index $E$ for the telescope coordinates in the Celestial Equatorial Frame. No index represents the true RA-DEC coordinates of the star.
 
-The vector of the star in the canonical celestial frame is:
+The vector of the star in the Celestial Equatorial Frame is:
 
 $$
 \vec{x}_{star} = \cos\delta (\cos\alpha \vec{\gamma} + \sin\alpha \vec{y_0}) + \sin\delta \vec{N}
@@ -55,7 +55,7 @@ $$
 \vec{x}_{star} = \cos\delta_T (\cos\alpha_T \vec{x_T} + \sin\alpha_T \vec{y_T}) + \sin\delta_T \vec{z_T}
 $$
 
-We must now write the telescope axis in the canonical frame:
+We must now write the telescope axis in the Celestial Equatorial Frame:
 
 $$
 \begin{matrix}
