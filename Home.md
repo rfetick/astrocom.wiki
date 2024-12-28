@@ -65,7 +65,7 @@ $$
 \end{matrix}
 $$
 
-For sake of simplicity, we use a first order development:
+For sake of simplicity, we use a first order development in $\alpha_E$ and $\delta_E$:
 
 $$
 \begin{matrix}
@@ -73,4 +73,10 @@ $$
 \vec{y_T} = \vec{y_0} - \alpha_E \vec{\gamma} \cr
 \vec{z_T} = \vec{N} - \delta_E \vec{\gamma}
 \end{matrix}
+$$
+
+By replacing these coordinates in the star position, we find:
+
+$$
+\vec{x}_{star} = (\cos\delta_T\cos\alpha_T - \alpha_E\cos\delta_T\sin\alpha_T - \delta_E\sin\delta_T) \vec{\gamma} + (\cos\delta_T\sin\alpha_T + \alpha_E\cos\delta_T\cos\alpha_T) \vec{y_0} + (\sin\delta_T + \delta_E\cos\delta_T\cos\alpha_T) \vec{N}
 $$
