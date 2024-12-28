@@ -2,40 +2,55 @@
 
 ### Coordinates transfer
 
-Let's consider the celestial canonical orthonormal basis:
+Let's consider the canonical celestial orthonormal basis:
 
 $$
-R_0 = (\vec{\gamma},\vec{y}_0,\vec{N})
+R_0 = (\vec{\gamma},\vec{y_0},\vec{N})
 $$
 
-where $\vec{\gamma}$ is the Vernal point, $\vec{N}$ the celestial North Pole and $\vec{y}_0$ completes the basis. We transfer to the intermediate basis:
+where $\vec{\gamma}$ is the Vernal point, $\vec{N}$ the celestial North Pole and $\vec{y_0}$ completes the basis. We transfer to the intermediate basis:
 
 $$
-R_1 = (\vec{x}_1,\vec{y}_1,\vec{z}_1)
+R_1 = (\vec{x_1},\vec{y_1},\vec{z_1})
 $$
 
 by a rotation of the angle $\alpha$ (the Right Ascension) around the North Pole $\vec{N}$. Consequently:
 
 $$
 \begin{matrix}
-\vec{x}_1 = \cos\alpha \vec{\gamma} + \sin\alpha \vec{y}_0 \cr
-\vec{y}_1 = \cos\alpha \vec{y}_0 - \sin\alpha \vec{\gamma} \cr
-\vec{z}_1 = \vec{N}
+\vec{x_1} = \cos\alpha \vec{\gamma} + \sin\alpha \vec{y_0} \cr
+\vec{y_1} = \cos\alpha \vec{y_0} - \sin\alpha \vec{\gamma} \cr
+\vec{z_1} = \vec{N}
 \end{matrix}
 $$
 
 Finally we transfer to the last basis:
 
 $$
-R_2 = (\vec{x}_2,\vec{y}_2,\vec{z}_2)
+R_2 = (\vec{x_2},\vec{y_2},\vec{z_2})
 $$
 
-by a rotation of the angle $\delta$ (the Declination) around the $\vec{y}_1$ axis. Consequently:
+by a rotation of the angle $\delta$ (the Declination) around the $\vec{y_1}$ axis. Consequently:
 
 $$
 \begin{matrix}
-\vec{x}_2 = \cos\delta \vec{x}_1 + \sin\delta \vec{z}_1 = \cos\delta (\cos\alpha \vec{\gamma} + \sin\alpha \vec{y}_0) + \sin\delta \vec{N} \cr
-\vec{y}_2 = \vec{y}_1 = \cos\alpha \vec{y}_0 - \sin\alpha \vec{\gamma} \cr
-\vec{z}_2 = \cos\delta \vec{z}_1 - \sin\delta \vec{x}_1 = \cos\delta \vec{N} - \sin\delta (\cos\alpha \vec{\gamma} + \sin\alpha \vec{y}_0)
+\vec{x_2} = \cos\delta \vec{x_1} + \sin\delta \vec{z_1} = \cos\delta (\cos\alpha \vec{\gamma} + \sin\alpha \vec{y_0}) + \sin\delta \vec{N} \cr
+\vec{y_2} = \vec{y_1} = \cos\alpha \vec{y_0} - \sin\alpha \vec{\gamma} \cr
+\vec{z_2} = \cos\delta \vec{z_1} - \sin\delta \vec{x_1} = \cos\delta \vec{N} - \sin\delta (\cos\alpha \vec{\gamma} + \sin\alpha \vec{y_0})
 \end{matrix}
+$$
+
+Now the good point is that these equations of transfer from $R_0$ to $R_2$ can either apply from the canonical celestial frame to the star direction (aka the star RA-DEC coordinates), from the telescope frame to the star direction (aka the star position in the telescope frame), and from the canonical celestial frame to the telescope frame (aka error term). Let's define the index $T$ for the star coordinates in the telescope frame, and the index $E$ for the telescope coordinates in the canonical frame. No index represent the true RA-DEC coordinates of the star.
+
+The vector of the star in the canonical celestial frame is:
+
+$$
+\vec{x}_{star} = \cos\delta (\cos\alpha \vec{\gamma} + \sin\alpha \vec{y_0}) + \sin\delta \vec{N}
+$$
+
+It can also be written in the telescope frame as:
+
+
+$$
+\vec{x}_{star} = \cos\delta_T (\cos\alpha_T \vec{x_T} + \sin\alpha_T \vec{y_T}) + \sin\delta_T \vec{z_T}
 $$
