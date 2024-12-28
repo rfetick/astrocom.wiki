@@ -17,15 +17,11 @@ $$
 by a rotation of the angle $\alpha$ (the Right Ascension) around the North Pole $\vec{N}$. Consequently:
 
 $$
-\vec{x}_1 = \cos\alpha \vec{\gamma} + \sin\alpha \vec{y}_0
-$$
-
-$$
-\vec{y}_1 = \cos\alpha \vec{y}_0 - \sin\alpha \vec{\gamma}
-$$
-
-$$
+\begin{matrix}
+\vec{x}_1 = \cos\alpha \vec{\gamma} + \sin\alpha \vec{y}_0 \cr
+\vec{y}_1 = \cos\alpha \vec{y}_0 - \sin\alpha \vec{\gamma} \cr
 \vec{z}_1 = \vec{N}
+\end{matrix}
 $$
 
 Finally we transfer to the last basis:
@@ -36,3 +32,10 @@ $$
 
 by a rotation of the angle $\delta$ (the Declination) around the $\vec{y}_1$ axis. Consequently:
 
+$$
+\begin{matrix}
+\vec{x}_2 = \cos\delta \vec{x}_1 + \sin\delta \vec{z}_1 = \cos\delta (\cos\alpha \vec{\gamma} + \sin\alpha \vec{y}_0) + \sin\delta \vec{N} \cr
+\vec{y}_2 = \vec{y}_1 = \cos\alpha \vec{y}_0 - \sin\alpha \vec{\gamma} \cr
+\vec{z}_2 = \cos\delta \vec{z}_1 - \sin\delta \vec{x}_1 = \cos\delta \vec{N} - \sin\delta (\cos\alpha \vec{\gamma} + \sin\alpha \vec{y}_0)
+\end{matrix}
+$$
