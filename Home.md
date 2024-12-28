@@ -54,3 +54,23 @@ It can also be written in the telescope frame as:
 $$
 \vec{x}_{star} = \cos\delta_T (\cos\alpha_T \vec{x_T} + \sin\alpha_T \vec{y_T}) + \sin\delta_T \vec{z_T}
 $$
+
+We must now write the telescope axis in the canonical frame:
+
+$$
+\begin{matrix}
+\vec{x_T} = \cos\delta_E (\cos\alpha_E \vec{\gamma} + \sin\alpha_E \vec{y_0}) + \sin\delta_E \vec{N} \cr
+\vec{y_T} = \cos\alpha_E \vec{y_0} - \sin\alpha_E \vec{\gamma} \cr
+\vec{z_T} = \cos\delta_E \vec{N} - \sin\delta_E (\cos\alpha_E \vec{\gamma} + \sin\alpha_E \vec{y_0})
+\end{matrix}
+$$
+
+For sake of simplicity, we use a first order development:
+
+$$
+\begin{matrix}
+\vec{x_T} = \vec{\gamma} + \alpha_E \vec{y_0} + \delta_E \vec{N} \cr
+\vec{y_T} = \vec{y_0} - \alpha_E \vec{\gamma} \cr
+\vec{z_T} = \vec{N} - \delta_E \vec{\gamma}
+\end{matrix}
+$$
