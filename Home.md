@@ -80,3 +80,13 @@ By replacing these coordinates in the star position, we find:
 $$
 \vec{x}_{star} = (\cos\delta_T\cos\alpha_T - \alpha_E\cos\delta_T\sin\alpha_T - \delta_E\sin\delta_T) \vec{\gamma} + (\cos\delta_T\sin\alpha_T + \alpha_E\cos\delta_T\cos\alpha_T) \vec{y_0} + (\sin\delta_T + \delta_E\cos\delta_T\cos\alpha_T) \vec{N}
 $$
+
+Making use of the true star coordinates $\alpha$ and $\delta$ (cf some equations above), we find the system of equations:
+
+$$
+\begin{matrix}
+\cos\delta \cos\alpha = \cos\delta_T\cos\alpha_T - \alpha_E\cos\delta_T\sin\alpha_T - \delta_E\sin\delta_T \cr
+\cos\delta \sin\alpha = \cos\delta_T\sin\alpha_T + \alpha_E\cos\delta_T\cos\alpha_T \cr
+\sin\delta = \sin\delta_T + \delta_E\cos\delta_T\cos\alpha_T
+\end{matrix}
+$$
