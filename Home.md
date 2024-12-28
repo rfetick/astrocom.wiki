@@ -90,3 +90,31 @@ $$
 \sin\delta = \sin\delta_T + \delta_E\cos\delta_T\cos\alpha_T
 \end{matrix}
 $$
+
+We write these equations as a matricial problem $Y=AX$ with:
+
+$$
+Y=
+\begin{pmatrix}
+\cos\delta \cos\alpha - \cos\delta_T\cos\alpha_T \cr
+\cos\delta \sin\alpha - \cos\delta_T\sin\alpha_T \cr
+\sin\delta - \sin\delta_T
+\end{pmatrix}
+$$
+
+$$
+A=
+\begin{pmatrix}
+-\cos\delta_T\sin\alpha_T & -\sin\delta_T \cr
+\cos\delta_T\cos\alpha_T & 0 \cr
+0 & \cos\delta_T\cos\alpha_T
+\end{pmatrix}
+$$
+
+$$
+X=
+\begin{pmatrix}
+\alpha_E \cr
+\delta_E
+\end{pmatrix}
+$$
