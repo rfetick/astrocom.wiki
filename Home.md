@@ -118,3 +118,31 @@ X=
 \delta_E
 \end{pmatrix}
 $$
+
+The solution is given by the pseudo-inverse $A^\dagger = (A^TA)^{-1}A^T$. We can compute:
+
+$$
+A^TA=
+\begin{pmatrix}
+\cos^2\delta_T & \cos\delta_T\sin\alpha_T\sin\delta_T \cr
+\cos\delta_T\sin\alpha_T\sin\delta_T & \sin^2\delta_T + \cos^2\delta_T\cos^2\alpha_T
+\end{pmatrix}
+$$
+
+We directly find:
+
+$$
+\det A^TA = \cos^2\delta_T (\sin^2\delta_T + \cos^2\delta_T\cos^2\alpha_T - \sin^2\alpha_T\sin^2\delta_T)
+$$
+
+Using the fun fact:
+
+$$
+\sin^2\delta_T = \sin^2\delta_T (\cos^2\alpha_T+\sin^2\alpha_T)
+$$
+
+We simplify:
+
+$$
+\det A^TA = \cos^2\delta_T \cos^2\alpha_T
+$$
