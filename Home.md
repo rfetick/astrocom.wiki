@@ -146,3 +146,7 @@ We simplify:
 $$
 \det A^TA = \cos^2\delta_T \cos^2\alpha_T
 $$
+
+In order to solve the system, the star coordinates must satisfy both conditions $\alpha_T\neq\pi/2$ $[\pi]$ and $\delta_T\neq\pi/2$ $[\pi]$. It means that the star cannot be located at the North Pole, South Pole, nor RA=6h nor RA=18h.
+
+Note: I was obviously expecting issues at North Pole and South Pole (since RA is not defined there), but I was not expecting a condition depending on the RA coordinates...
