@@ -1,5 +1,3 @@
-# Coordinates transfer
-
 Let's consider the Celestial Equatorial Frame:
 
 $$
