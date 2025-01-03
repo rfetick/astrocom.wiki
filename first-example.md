@@ -1,6 +1,6 @@
 You can open or run the script provided in the `example` folder.
 ```
-python example/run.py
+python example/cli.py
 ```
 It opens a command line interface to communicate with the mount.
 ```
@@ -18,8 +18,8 @@ Type help or ? to list commands.
     track                     Start sideral tracking
     status                    Print status and position of motors
     time                      Print current time
-    ra [arcmin]               Step move along the RA axis
-    dec [arcmin]              Step move along the DEC axis
+    ra [speed]                Start fast moving along the RA axis
+    dec [speed]               Start fast moving along the DEC axis
     goto [hrXXXX name ra dec] Define goto position with HR number, star name or RA-DEC coord
     start [axis]              Start moving on one or both axis
     stop [axis]               Stop moving on one or both axis
